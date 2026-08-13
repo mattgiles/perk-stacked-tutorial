@@ -2,5 +2,5 @@
 
 
 def normalize(text: str) -> str:
-    """Collapse whitespace runs to single spaces, strip, and lowercase."""
+    """Collapse whitespace runs to single spaces, strip the ends, and lowercase."""
     return " ".join(text.split()).lower()
