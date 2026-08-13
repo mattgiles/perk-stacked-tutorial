@@ -1,0 +1,51 @@
+# Managed by perk convergence (perk init / perk doctor --fix) — do not edit by hand.
+[managed]
+version = "2.3.0"
+
+[managed.artifacts.agents-block]
+path = "AGENTS.md"
+kind = "block"
+version = "2.3.0"
+hash = "sha256:6d98e81ec77c5e432e36f14391b3b495555d75ce7a18adab81b5f2c7dcdf6e6b"
+
+[managed.artifacts.gitignore-block]
+path = ".gitignore"
+kind = "block"
+version = "2.3.0"
+hash = "sha256:fa05b3dc6d66499eac48d149c04743782b5a031c80e9b45420293112cb1cabb0"
+
+[managed.artifacts.remote-setup-action]
+path = ".github/actions/perk-remote-setup/action.yml"
+kind = "file"
+version = "2.3.0"
+hash = "sha256:46cc68da99714afa5231fac85664796f1bbada55bdbe3054e74a7870970143e3"
+
+[managed.artifacts.required-perk-version]
+path = ".perk/required-perk-version"
+kind = "file"
+version = "2.3.0"
+hash = "sha256:a42caf4a54bbbe27aa45b6efbc6356c5e299b19763e728b6cdb7201b02ebbe36"
+
+[managed.artifacts.runner-workflow]
+path = ".github/workflows/perk-run.yml"
+kind = "file"
+version = "2.3.0"
+hash = "sha256:4170039cf86be25086f62a80e99abf8313df88a2c4075c310af6efd09459ea1e"
+
+[managed.artifacts.settings-wiring]
+path = ".pi/settings.json"
+kind = "block"
+version = "2.3.0"
+hash = "sha256:cb15d2fcab5a20bbb50afa68b501129a0a7a70d539ab6284f2cafc0313bbad99"
+
+[managed.artifacts.skills-manifest]
+path = ".agents/manifest.d/perk.yaml"
+kind = "file"
+version = "2.3.0"
+hash = "sha256:4dac4df2c89f75592d0435d84e11e0280da4393f5a55a1fdf780335b1c0e3331"
+
+[managed.artifacts.subagent-agents]
+path = ".pi/agents/perk/"
+kind = "directory"
+version = "2.3.0"
+hash = "sha256:ea23d650190eaabfc8c0da4dfc26e3c75d996dda5b9781dc226976c8d8bad96b"
